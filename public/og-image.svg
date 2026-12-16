@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020617" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e1b4b" />
+    </linearGradient>
+    <linearGradient id="badge" x1="0" y1="0" x2="96" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="50%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#d946ef" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <circle cx="980" cy="140" r="240" fill="#6366f1" fill-opacity="0.12" />
+  <circle cx="220" cy="520" r="220" fill="#d946ef" fill-opacity="0.1" />
+
+  <g transform="translate(100, 175)">
+    <rect width="88" height="88" rx="22" fill="url(#badge)" />
+    <path
+      d="M44 18L50.6 34.8L68.5 36.2L54.8 47.9L59 65.5L44 56L29 65.5L33.2 47.9L19.5 36.2L37.4 34.8L44 18Z"
+      fill="#ffffff"
+    />
+    <text x="116" y="42" fill="#ffffff" font-family="Inter, Segoe UI, sans-serif" font-size="48" font-weight="800">
+      StarPulse
+    </text>
+    <text x="116" y="78" fill="#a5b4fc" font-family="Inter, Segoe UI, sans-serif" font-size="22" font-weight="600">
+      GitHub Trending &amp; Most Starred Repositories
+    </text>
+    <text x="0" y="165" fill="#cbd5e1" font-family="Inter, Segoe UI, sans-serif" font-size="28" font-weight="400">
+      Discover fast-growing open-source projects with live commit analytics,
+    </text>
+    <text x="0" y="208" fill="#cbd5e1" font-family="Inter, Segoe UI, sans-serif" font-size="28" font-weight="400">
+      star velocity, language breakdowns, and side-by-side comparisons.
+    </text>
+  </g>
+</svg>
