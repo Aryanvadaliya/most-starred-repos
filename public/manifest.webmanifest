@@ -1,0 +1,17 @@
+{
+  "name": "StarPulse — GitHub Trending & Most Starred Repos",
+  "short_name": "StarPulse",
+  "description": "Discover fast-growing & most starred GitHub repositories with live commit analytics, language breakdowns, and side-by-side comparison.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#6366f1",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
